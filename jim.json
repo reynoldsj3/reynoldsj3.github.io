@@ -19,7 +19,8 @@
   "friends": [
     {
       "name": "Adam",
-      "link": "adam.html"
+      "link": "adam.html",
+      "photo": "/media/tempimagek5ddzj.jpg"
     },
     {
       "name": "The MDG Crew",

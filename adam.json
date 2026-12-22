@@ -3,51 +3,59 @@
   "space": "AdamSpace",
   "theme": "Classic Eyesore",
   "startPimped": false,
-  "calm": false,
+  "calm": true,
   "photo": "/media/img-0871.jpeg",
-  "headline": "[your dramatic 2004 headline here]",
-  "mood": "[nostalgic]",
+  "headline": "None of us understand what we’re doing, but we do beautiful things anyway.",
+  "mood": "accomplished",
   "lastLogin": "12/22/2026",
   "gender": "Male",
   "age": "42",
   "location": "Scranton, PA",
   "country": "United States",
   "songTitle": "[your profile song]",
-  "aboutMe": "Jim and I go way back to the '90s: AIM, mixtapes, and recording my boy band album in a basement in Scranton, powered by stale corn chips.\n\n[Add the rest of your story here.]",
-  "meet": "[Who would you like to meet? 2004 answers only.]",
+  "aboutMe": "Born in the era of AIM screen names, burned CDs, mixtapes, and staying up way too late waiting for someone to sign on.\n\nFormer basement boy band heartthrob (self-appointed). Recorded what I was certain would be a multi-platinum album in a basement in Scranton, fueled by stale corn chips, big dreams, and absolutely zero record-label interest.\n\nPart musician, part entertainer, full-time overthinker. Still chasing good times, making memories, and occasionally pretending I’m famous.\n\nCurrently accepting friend requests, compliments, and record deals.",
+  "meet": "Jack Kerouac, Allen Ginsberg, and Kurt Cobain.",
   "friendCount": 8,
   "friends": [
     {
       "name": "Jim",
-      "link": "jim.html"
+      "link": "jim.html",
+      "photo": "/media/jim.jpeg"
     },
     {
       "name": "The MDG Crew",
-      "link": "https://www.themdgcrew.com"
-    },
-    {
-      "name": "The Push",
-      "link": "https://www.adamandjim.com/music/the-push"
-    },
-    {
-      "name": "Project 5",
-      "link": "https://www.adamandjim.com/music/project-5"
-    },
-    {
-      "name": "Evalution",
-      "link": "https://www.adamandjim.com/music/evalution"
-    },
-    {
-      "name": "Cameron Avenue Band",
-      "link": "https://www.cameronavenue.com/the-cameron-avenue-band"
-    },
-    {
-      "name": "Basement Records",
-      "link": "https://www.adamandjim.com/favorite-places/basement-records"
+      "link": "https://www.themdgcrew.com",
+      "photo": "/media/unnamed.jpg"
     },
     {
       "name": "FREAKQUELS",
-      "link": "https://www.freakquelspodcast.com/"
+      "link": "https://www.freakquelspodcast.com/",
+      "photo": "/media/img-0921.jpeg"
+    },
+    {
+      "name": "Evalution",
+      "link": "https://www.adamandjim.com/music/evalution",
+      "photo": "/media/unnamed.png"
+    },
+    {
+      "name": "Project 5",
+      "link": "https://www.adamandjim.com/music/project-5",
+      "photo": "/media/unnamed-3.jpg"
+    },
+    {
+      "name": "The Push",
+      "link": "https://www.adamandjim.com/music/the-push",
+      "photo": "/media/unnamed-2.jpg"
+    },
+    {
+      "name": "Cameron Avenue Band",
+      "link": "https://www.cameronavenue.com/the-cameron-avenue-band",
+      "photo": "/media/unnamed-1.png"
+    },
+    {
+      "name": "Basement Records",
+      "link": "https://www.adamandjim.com/favorite-places/basement-records",
+      "photo": "/media/8dc4eba4-44c9-4e4b-b718-9d78f4244500.png"
     }
   ],
   "blog": [

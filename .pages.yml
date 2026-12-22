@@ -1,0 +1,479 @@
+media:
+  - name: media
+    label: Photos and songs
+    input: media
+    output: /media
+    rename: safe
+    extensions: [jpg, jpeg, png, gif, webp, mp3, m4a]
+
+content:
+  - name: jim
+    label: JimSpace
+    type: file
+    path: jim.json
+    format: json
+    fields:
+      - name: name
+        label: "Display name"
+        type: string
+      - name: space
+        label: "Page title"
+        type: string
+        description: "The big name in the top bar"
+      - name: theme
+        label: "Pimped theme"
+        type: select
+        description: "Leave empty for Hot Rod Inferno"
+        options:
+          values:
+            - "Hot Rod Inferno"
+            - "Lime Leopard"
+            - "Emo Heartbreak"
+            - "Glitter Princess"
+            - "1337 H4X0R"
+            - "Rave Overload"
+            - "Classic Eyesore"
+            - "Surprise Me"
+            - "Custom"
+      - name: startPimped
+        label: "Load the page already pimped"
+        type: boolean
+      - name: ticker
+        label: "Scrolling message"
+        type: string
+        description: "Shows when pimped. Leave empty for the built-in one, or type none to hide it."
+      - name: calm
+        label: "Turn off falling stuff and cursor sparkles"
+        type: boolean
+      - name: photo
+        label: "Default photo"
+        type: image
+        options:
+          media: media
+      - name: headline
+        label: "Headline"
+        type: string
+        description: "Quotation marks are added for you"
+      - name: mood
+        label: "Mood"
+        type: string
+      - name: lastLogin
+        label: "Last login"
+        type: string
+      - name: gender
+        label: "Gender"
+        type: string
+      - name: age
+        label: "Age"
+        type: string
+      - name: location
+        label: "Location"
+        type: string
+      - name: country
+        label: "Country"
+        type: string
+      - name: songTitle
+        label: "Profile song title"
+        type: string
+      - name: songFile
+        label: "Profile song (MP3)"
+        type: file
+        options:
+          media: media
+          extensions: [mp3, m4a]
+      - name: aboutMe
+        label: "About me"
+        type: text
+      - name: meet
+        label: "Who I'd like to meet"
+        type: text
+      - name: friendCount
+        label: "Number of friends"
+        type: number
+        description: "Any number you like. Leave empty to count the list below."
+      - name: friends
+        label: "Top 8"
+        type: object
+        description: "The first eight friends are the ones that matter. Choose wisely."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        fields:
+          - name: name
+            label: "Name"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+          - name: photo
+            label: "Photo"
+            type: image
+            options:
+              media: media
+      - name: blog
+        label: "Blog entries"
+        type: object
+        description: "The link and text are both optional."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: interests
+        label: "Interests"
+        type: object
+        description: "Leave the text empty to hide a row."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: details
+        label: "Details"
+        type: object
+        description: "Leave the text empty to hide a row."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: comments
+        label: "Friends comments"
+        type: object
+        description: "Copy your favorites over from the guestbook."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        fields:
+          - name: name
+            label: "Name"
+            type: string
+          - name: date
+            label: "Date"
+            type: string
+          - name: message
+            label: "Comment"
+            type: text
+      - name: contact
+        label: "Contact box links"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+      - name: pageUrl
+        label: "Page URL shown on profile"
+        type: string
+      - name: customBackground
+        label: "Custom: background color"
+        type: string
+        description: "Only used with the Custom theme. A color name like hotpink, or a code like #ff00aa."
+      - name: customPattern
+        label: "Custom: background pattern"
+        type: select
+        options:
+          values:
+            - "flames"
+            - "leopard"
+            - "checker"
+            - "hearts"
+            - "binary"
+            - "rave"
+            - "stars"
+            - "none"
+      - name: customPicture
+        label: "Custom: tiled background picture"
+        type: image
+        description: "Replaces the pattern"
+        options:
+          media: media
+      - name: customPanel
+        label: "Custom: box color"
+        type: string
+      - name: customText
+        label: "Custom: text color"
+        type: string
+      - name: customLinks
+        label: "Custom: link color"
+        type: string
+      - name: customHeadings
+        label: "Custom: heading color"
+        type: string
+      - name: customBorder
+        label: "Custom: border color"
+        type: string
+      - name: customFont
+        label: "Custom: font"
+        type: select
+        options:
+          values:
+            - "Comic Sans"
+            - "Papyrus"
+            - "Courier New"
+            - "Trebuchet"
+            - "Impact"
+  - name: adam
+    label: AdamSpace
+    type: file
+    path: adam.json
+    format: json
+    fields:
+      - name: name
+        label: "Display name"
+        type: string
+      - name: space
+        label: "Page title"
+        type: string
+        description: "The big name in the top bar"
+      - name: theme
+        label: "Pimped theme"
+        type: select
+        description: "Leave empty for Lime Leopard"
+        options:
+          values:
+            - "Hot Rod Inferno"
+            - "Lime Leopard"
+            - "Emo Heartbreak"
+            - "Glitter Princess"
+            - "1337 H4X0R"
+            - "Rave Overload"
+            - "Classic Eyesore"
+            - "Surprise Me"
+            - "Custom"
+      - name: startPimped
+        label: "Load the page already pimped"
+        type: boolean
+      - name: ticker
+        label: "Scrolling message"
+        type: string
+        description: "Shows when pimped. Leave empty for the built-in one, or type none to hide it."
+      - name: calm
+        label: "Turn off falling stuff and cursor sparkles"
+        type: boolean
+      - name: photo
+        label: "Default photo"
+        type: image
+        options:
+          media: media
+      - name: headline
+        label: "Headline"
+        type: string
+        description: "Quotation marks are added for you"
+      - name: mood
+        label: "Mood"
+        type: string
+      - name: lastLogin
+        label: "Last login"
+        type: string
+      - name: gender
+        label: "Gender"
+        type: string
+      - name: age
+        label: "Age"
+        type: string
+      - name: location
+        label: "Location"
+        type: string
+      - name: country
+        label: "Country"
+        type: string
+      - name: songTitle
+        label: "Profile song title"
+        type: string
+      - name: songFile
+        label: "Profile song (MP3)"
+        type: file
+        options:
+          media: media
+          extensions: [mp3, m4a]
+      - name: aboutMe
+        label: "About me"
+        type: text
+      - name: meet
+        label: "Who I'd like to meet"
+        type: text
+      - name: friendCount
+        label: "Number of friends"
+        type: number
+        description: "Any number you like. Leave empty to count the list below."
+      - name: friends
+        label: "Top 8"
+        type: object
+        description: "The first eight friends are the ones that matter. Choose wisely."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        fields:
+          - name: name
+            label: "Name"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+          - name: photo
+            label: "Photo"
+            type: image
+            options:
+              media: media
+      - name: blog
+        label: "Blog entries"
+        type: object
+        description: "The link and text are both optional."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: interests
+        label: "Interests"
+        type: object
+        description: "Leave the text empty to hide a row."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: details
+        label: "Details"
+        type: object
+        description: "Leave the text empty to hide a row."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{label}'
+        fields:
+          - name: label
+            label: "Label"
+            type: string
+          - name: text
+            label: "Text"
+            type: text
+      - name: comments
+        label: "Friends comments"
+        type: object
+        description: "Copy your favorites over from the guestbook."
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        fields:
+          - name: name
+            label: "Name"
+            type: string
+          - name: date
+            label: "Date"
+            type: string
+          - name: message
+            label: "Comment"
+            type: text
+      - name: contact
+        label: "Contact box links"
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: title
+            label: "Title"
+            type: string
+          - name: link
+            label: "Link"
+            type: string
+      - name: pageUrl
+        label: "Page URL shown on profile"
+        type: string
+      - name: customBackground
+        label: "Custom: background color"
+        type: string
+        description: "Only used with the Custom theme. A color name like hotpink, or a code like #ff00aa."
+      - name: customPattern
+        label: "Custom: background pattern"
+        type: select
+        options:
+          values:
+            - "flames"
+            - "leopard"
+            - "checker"
+            - "hearts"
+            - "binary"
+            - "rave"
+            - "stars"
+            - "none"
+      - name: customPicture
+        label: "Custom: tiled background picture"
+        type: image
+        description: "Replaces the pattern"
+        options:
+          media: media
+      - name: customPanel
+        label: "Custom: box color"
+        type: string
+      - name: customText
+        label: "Custom: text color"
+        type: string
+      - name: customLinks
+        label: "Custom: link color"
+        type: string
+      - name: customHeadings
+        label: "Custom: heading color"
+        type: string
+      - name: customBorder
+        label: "Custom: border color"
+        type: string
+      - name: customFont
+        label: "Custom: font"
+        type: select
+        options:
+          values:
+            - "Comic Sans"
+            - "Papyrus"
+            - "Courier New"
+            - "Trebuchet"
+            - "Impact"

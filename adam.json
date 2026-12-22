@@ -1,0 +1,135 @@
+{
+  "name": "Adam",
+  "space": "AdamSpace",
+  "photo": "",
+  "headline": "[your dramatic 2004 headline here]",
+  "mood": "[nostalgic]",
+  "lastLogin": "12/22/2004",
+  "gender": "Male",
+  "age": "[age you admit to]",
+  "location": "[your town, STATE]",
+  "country": "United States",
+  "songTitle": "[your profile song]",
+  "songFile": "",
+  "aboutMe": "Jim and I go way back to the '90s: AIM, mixtapes, and recording my boy band album in a basement in Scranton, powered by stale corn chips.\n\n[Add the rest of your story here.]",
+  "meet": "[Who would you like to meet? 2004 answers only.]",
+  "friendCount": 8,
+  "friends": [
+    {
+      "name": "Jim",
+      "link": "jim.html",
+      "photo": ""
+    },
+    {
+      "name": "The MDG Crew",
+      "link": "https://www.themdgcrew.com",
+      "photo": ""
+    },
+    {
+      "name": "The Push",
+      "link": "https://www.adamandjim.com/music/the-push",
+      "photo": ""
+    },
+    {
+      "name": "Project 5",
+      "link": "https://www.adamandjim.com/music/project-5",
+      "photo": ""
+    },
+    {
+      "name": "Evalution",
+      "link": "https://www.adamandjim.com/music/evalution",
+      "photo": ""
+    },
+    {
+      "name": "Cameron Avenue Band",
+      "link": "https://www.cameronavenue.com/the-cameron-avenue-band",
+      "photo": ""
+    },
+    {
+      "name": "Basement Records",
+      "link": "https://www.adamandjim.com/favorite-places/basement-records",
+      "photo": ""
+    },
+    {
+      "name": "FREAKQUELS",
+      "link": "https://www.freakquelspodcast.com/",
+      "photo": ""
+    }
+  ],
+  "blog": [
+    {
+      "title": "Welcome to my page!!!",
+      "link": "https://www.adamandjim.com/home",
+      "text": ""
+    },
+    {
+      "title": "Listen to us on the WinAmp player",
+      "link": "https://www.adamandjim.com/music",
+      "text": ""
+    }
+  ],
+  "interests": [
+    {
+      "label": "General",
+      "text": "Mixtapes, AOL Instant Messenger, beatboxing in the lunchroom"
+    },
+    {
+      "label": "Music",
+      "text": "[bands you had on repeat in 2004]"
+    },
+    {
+      "label": "Movies",
+      "text": "Cry Wolf, [rest of your DVD shelf]"
+    },
+    {
+      "label": "Television",
+      "text": "[shows you taped]"
+    },
+    {
+      "label": "Books",
+      "text": "[your books]"
+    },
+    {
+      "label": "Heroes",
+      "text": "[your heroes]"
+    }
+  ],
+  "details": [
+    {
+      "label": "Status",
+      "text": "[your status]"
+    },
+    {
+      "label": "Here for",
+      "text": "Friends, Music"
+    },
+    {
+      "label": "Hometown",
+      "text": "[your hometown]"
+    },
+    {
+      "label": "Occupation",
+      "text": "Musician, [day job]"
+    }
+  ],
+  "comments": [],
+  "contact": [
+    {
+      "title": "Sign Guestbook",
+      "link": "https://www.adamandjim.com/guestbook"
+    },
+    {
+      "title": "Hear Our Music",
+      "link": "https://www.adamandjim.com/music"
+    },
+    {
+      "title": "See Our Shows",
+      "link": "https://www.adamandjim.com/shows"
+    },
+    {
+      "title": "Go to JimSpace",
+      "link": "jim.html"
+    }
+  ],
+  "pageUrl": "www.adamandjim.com"
+}

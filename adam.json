@@ -12,8 +12,8 @@
   "age": "42",
   "location": "Scranton, PA",
   "country": "United States",
-  "songTitle": "[your profile song]",
-  "aboutMe": "Born in the era of AIM screen names, burned CDs, mixtapes, and staying up way too late waiting for someone to sign on.\n\nFormer basement boy band heartthrob (self-appointed). Recorded what I was certain would be a multi-platinum album in a basement in Scranton, fueled by stale corn chips, big dreams, and absolutely zero record-label interest.\n\nPart musician, part entertainer, full-time overthinker. Still chasing good times, making memories, and occasionally pretending I’m famous.\n\nCurrently accepting friend requests, compliments, and record deals.",
+  "songTitle": "Harvey Danger - Flagpole Sitta",
+  "aboutMe": "90s soul living in a 2026 world.\n\nMusician. Dreamer. Professional overthinker. Part-time philosopher. Full-time nostalgic.\n\nRaised on mixtapes, AIM, basement recording sessions, and dreams that were probably bigger than the budget.\n\nSomewhere between Kerouac, Cobain, and a little too much caffeine, I’m still figuring it all out.\n\nI appreciate good music, deep conversations, obscure references, late-night thoughts, and people who aren’t afraid to be a little different.\n\nStill believe albums should be listened to front to back, lyrics should mean something, and life is too short for small talk.",
   "meet": "Jack Kerouac, Allen Ginsberg, and Kurt Cobain.",
   "friendCount": 8,
   "friends": [
@@ -71,7 +71,7 @@
   "interests": [
     {
       "label": "General",
-      "text": "Mixtapes, AOL Instant Messenger, beatboxing in the lunchroom"
+      "text": "If I can go back in time it would be nothing but mixtapes, AOL Instant Messenger, beatboxing in the lunchroom with Jim."
     },
     {
       "label": "Music",
@@ -87,7 +87,7 @@
     },
     {
       "label": "Books",
-      "text": "The Neverending Story, Harry Potter, Perks of Being a Wallflower, Perfume and anything that makes for a good read."
+      "text": "The Neverending Story, Harry Potter, Perks of Being a Wallflower, Perfume, and anything that makes for a good read."
     },
     {
       "label": "Heroes",

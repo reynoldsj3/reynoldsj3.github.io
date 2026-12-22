@@ -1,7 +1,9 @@
 {
   "name": "Adam",
   "space": "AdamSpace",
-  "photo": "",
+  "theme": "Surprise Me",
+  "startPimped": false,
+  "calm": false,
   "headline": "[your dramatic 2004 headline here]",
   "mood": "[nostalgic]",
   "lastLogin": "12/22/2004",
@@ -10,62 +12,51 @@
   "location": "[your town, STATE]",
   "country": "United States",
   "songTitle": "[your profile song]",
-  "songFile": "",
   "aboutMe": "Jim and I go way back to the '90s: AIM, mixtapes, and recording my boy band album in a basement in Scranton, powered by stale corn chips.\n\n[Add the rest of your story here.]",
   "meet": "[Who would you like to meet? 2004 answers only.]",
   "friendCount": 8,
   "friends": [
     {
       "name": "Jim",
-      "link": "jim.html",
-      "photo": ""
+      "link": "jim.html"
     },
     {
       "name": "The MDG Crew",
-      "link": "https://www.themdgcrew.com",
-      "photo": ""
+      "link": "https://www.themdgcrew.com"
     },
     {
       "name": "The Push",
-      "link": "https://www.adamandjim.com/music/the-push",
-      "photo": ""
+      "link": "https://www.adamandjim.com/music/the-push"
     },
     {
       "name": "Project 5",
-      "link": "https://www.adamandjim.com/music/project-5",
-      "photo": ""
+      "link": "https://www.adamandjim.com/music/project-5"
     },
     {
       "name": "Evalution",
-      "link": "https://www.adamandjim.com/music/evalution",
-      "photo": ""
+      "link": "https://www.adamandjim.com/music/evalution"
     },
     {
       "name": "Cameron Avenue Band",
-      "link": "https://www.cameronavenue.com/the-cameron-avenue-band",
-      "photo": ""
+      "link": "https://www.cameronavenue.com/the-cameron-avenue-band"
     },
     {
       "name": "Basement Records",
-      "link": "https://www.adamandjim.com/favorite-places/basement-records",
-      "photo": ""
+      "link": "https://www.adamandjim.com/favorite-places/basement-records"
     },
     {
       "name": "FREAKQUELS",
-      "link": "https://www.freakquelspodcast.com/",
-      "photo": ""
+      "link": "https://www.freakquelspodcast.com/"
     }
   ],
   "blog": [
     {
       "title": "Welcome to my page!!!",
-      "link": "https://www.adamandjim.com/home",
-      "text": ""
+      "link": "https://www.adamandjim.com/home"
     },
     {
       "title": "Listen to us on the WinAmp player",
-      "link": "https://www.adamandjim.com/music",
-      "text": ""
+      "link": "https://www.adamandjim.com/music"
     }
   ],
   "interests": [
@@ -112,7 +103,6 @@
       "text": "Musician, [day job]"
     }
   ],
-  "comments": [],
   "contact": [
     {
       "title": "Sign Guestbook",

@@ -131,5 +131,6 @@
       "link": "jim.html"
     }
   ],
-  "pageUrl": "www.adamandjim.com"
+  "pageUrl": "www.adamandjim.com",
+  "customPattern": "stars"
 }

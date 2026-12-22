@@ -23,23 +23,28 @@
     },
     {
       "name": "The MDG Crew",
-      "link": "https://www.themdgcrew.com"
+      "link": "https://www.themdgcrew.com",
+      "photo": "/media/unnamed.jpg"
     },
     {
       "name": "Cameron Avenue Band",
-      "link": "https://www.cameronavenue.com/the-cameron-avenue-band"
+      "link": "https://www.cameronavenue.com/the-cameron-avenue-band",
+      "photo": "/media/unnamed-4.jpg"
     },
     {
       "name": "The Push",
-      "link": "https://www.adamandjim.com/music/the-push"
+      "link": "https://www.adamandjim.com/music/the-push",
+      "photo": "/media/unnamed-2.jpg"
     },
     {
       "name": "Project 5",
-      "link": "https://www.adamandjim.com/music/project-5"
+      "link": "https://www.adamandjim.com/music/project-5",
+      "photo": "/media/unnamed-3.jpg"
     },
     {
       "name": "Evalution",
-      "link": "https://www.adamandjim.com/music/evalution"
+      "link": "https://www.adamandjim.com/music/evalution",
+      "photo": "/media/unnamed.png"
     },
     {
       "name": "Basement Records",

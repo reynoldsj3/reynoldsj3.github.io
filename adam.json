@@ -3,7 +3,7 @@
   "space": "AdamSpace",
   "theme": "Classic Eyesore",
   "startPimped": false,
-  "ticker": "None",
+  "ticker": "none",
   "calm": true,
   "photo": "/media/img-0871.jpeg",
   "headline": "None of us understand what we’re doing, but we do beautiful things anyway.",
@@ -132,5 +132,5 @@
     }
   ],
   "pageUrl": "www.adamandjim.com",
-  "customPattern": "stars"
+  "customPattern": "none"
 }

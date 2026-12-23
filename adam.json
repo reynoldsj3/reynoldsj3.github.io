@@ -101,7 +101,7 @@
     },
     {
       "label": "Here for",
-      "text": "Friends, Music"
+      "text": "Friends and Music."
     },
     {
       "label": "Hometown",
@@ -109,7 +109,7 @@
     },
     {
       "label": "Occupation",
-      "text": "Musician, Sales Trainer"
+      "text": "Musician and Sales Trainer."
     }
   ],
   "contact": [
@@ -131,5 +131,6 @@
     }
   ],
   "pageUrl": "www.adamandjim.com",
-  "customPattern": "none"
+  "customPattern": "none",
+  "customFont": "Comic Sans"
 }

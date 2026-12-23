@@ -91,7 +91,7 @@
     },
     {
       "label": "Heroes",
-      "text": "My Wife and Kids!"
+      "text": "My Wife and Kids."
     }
   ],
   "details": [
@@ -101,7 +101,7 @@
     },
     {
       "label": "Here for",
-      "text": "Friends and Music."
+      "text": "Friends, Music"
     },
     {
       "label": "Hometown",
@@ -109,7 +109,7 @@
     },
     {
       "label": "Occupation",
-      "text": "Musician and Sales Trainer."
+      "text": "Musician, Sales Trainer"
     }
   ],
   "contact": [
@@ -131,6 +131,5 @@
     }
   ],
   "pageUrl": "www.adamandjim.com",
-  "customPattern": "none",
-  "customFont": "Comic Sans"
+  "customPattern": "none"
 }
